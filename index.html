@@ -221,7 +221,7 @@
   // TODO: conectar con tu backend (o con SSO corporativo).
   // Debe devolver una sesión segura (cookie HttpOnly), nunca guardar la contraseña en el navegador.
   async function authenticate(email, password) {
-    const res = await fetch("/api/auth/login", {
+    const res = await fetch("https://tu-backend-en-linea.onrender.com/api/auth/login", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       credentials: "include",
